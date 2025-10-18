@@ -1,0 +1,13 @@
+cd path/to/your/repo
+
+# check status (optional, to see what changed)
+git status
+
+# add all changes
+git add .
+
+# commit with a message
+git commit -m "your commit message"
+
+# push to GitHub
+git push origin main
